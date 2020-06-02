@@ -3,8 +3,8 @@
 - [x] pyramid
 - [x] skillion (only if roof direction is tagged)
 - [x] gabled
-- [ ] hipped -> fallback: flat
-- [ ] half-hipped -> fallback: flat
+- [ ] hipped -> fallback: gabled
+- [ ] half-hipped -> fallback: gabled
 - [ ] gambrel -> fallback: gabled
 - [ ] mansard -> fallback: gabled
 - [ ] round
